@@ -1,6 +1,3 @@
-import subtract from '@19h47/subtract';
-import sum from '@19h47/sum';
-
 /**
  * Class Counter
  *
@@ -44,10 +41,10 @@ export default class Counter {
 
 	calc(checked, number, total) {
 		if (checked) {
-			return this.render(sum(number, total));
+			return this.render(total + number);
 		}
 
-		return this.render(subtract(total, number));
+		return this.render(total - number);
 	}
 
 	/**
